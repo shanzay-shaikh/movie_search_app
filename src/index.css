@@ -1,0 +1,177 @@
+@import "tailwindcss";
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+a {
+  font-weight: 500;
+  color: whitesmoke;
+  text-decoration: inherit;
+}
+
+a:hover {
+  color: #535bf2;
+}
+
+body {
+  margin: 0;
+  display: block;
+  min-width: 320px;
+  min-height: 100vh;
+
+}
+
+h1 {
+  font-size: 3.2em;
+  line-height: 1.1;
+}
+
+/* Button styles – consistent dark theme */
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #000;
+  color: #fff;
+  cursor: pointer;
+  border-color: #3b82f6;
+  transition: border-color 0.25s, background-color 0.25s, color 0.25s;
+}
+
+button:hover {
+  border-color: #646cff;
+  background-color: #111;
+}
+
+button:focus,
+button:focus-visible {
+  outline: 4px auto -webkit-focus-ring-color;
+}
+
+/* Remove this to preserve dark theme globally */
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+
+  a:hover {
+    color: #747bff;
+  }
+}
+
+/* Hide scrollbar nicely */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* 🌟 Custom scrollbar for trending/new release sliders */
+.scrollbar-blue::-webkit-scrollbar {
+  height: 6px; /* for horizontal scrolling */
+  width: 6px;  /* for vertical scrolling if needed */
+}
+
+.scrollbar-blue::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-blue::-webkit-scrollbar-thumb {
+  background-color: #3b82f6; /* Tailwind blue-500 */
+  border-radius: 10px;
+  border: 1px solid transparent;
+}
+
+.scrollbar-blue {
+  scrollbar-width: thin;
+  scrollbar-color: #3b82f6 transparent;
+}
+.scrollbar-blue::-webkit-scrollbar {
+  height: 6px;
+  width: 6px;
+}
+.scrollbar-blue::-webkit-scrollbar-thumb {
+  background-color: #3b82f6; /* blue-500 */
+  border-radius: 10px;
+}
+.scrollbar-blue {
+  scrollbar-width: thin;
+  scrollbar-color: #3b82f6 transparent;
+}
+/* 👇 Thin blue scrollbar style */
+.scrollbar-thin::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+.scrollbar-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin::-webkit-scrollbar-thumb {
+  background-color: #3b82f6; /* Tailwind's blue-500 */
+  border-radius: 10px;
+}
+
+.scrollbar-thin {
+  scrollbar-width: thin;
+  scrollbar-color: #3b82f6 transparent;
+}
+
+
+
+
+
+/* Custom thin blue horizontal scrollbar */
+.scrollbar-thin-blue::-webkit-scrollbar {
+  height: 6px;
+}
+
+.scrollbar-thin-blue::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.scrollbar-thin-blue::-webkit-scrollbar-thumb {
+  background-color: #3b82f6; /* Tailwind blue-500 */
+  border-radius: 10px;
+}
+body {
+  overflow-x: hidden;
+}
+/* Custom blue thin scrollbar */
+.custom-scrollbar::-webkit-scrollbar {
+  width: 6px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  background-color: #3b82f6; /* Tailwind's blue-500 */
+  border-radius: 6px;
+}
+
+.custom-scrollbar {
+  scrollbar-width: thin; /* Firefox */
+  scrollbar-color: #3b82f6 transparent; /* Firefox */
+}
